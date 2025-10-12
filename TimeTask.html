@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Task</title>
+</head>
+<body>
+    <script>
+
+        // Print "Hello" after 2 seconds
+        console.log("Hello");
+
+        setTimeout(() =>{
+            console.log("Hello after 2 sec");
+        }, 2000);
+
+        //Counter 1–10 using setInterval
+        let count = 1 ;
+        let interval = setInterval(() =>{ 
+            console.log(count);
+            count++;
+            if(count>10){
+                 clearInterval(interval);
+                
+            }
+        }, 1000);
+
+        //  Show "Loading..." then replace with "Data Loaded" after 3 seconds
+        console.log("Loading...");
+        setTimeout(() => {
+        console.log("Data Loaded");
+        }, 3000);
+
+    </script>
+    
+        
+    
+</body>
+</html>    

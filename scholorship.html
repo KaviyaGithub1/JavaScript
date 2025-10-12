@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task3</title>
+    <style>
+        body{
+             font-family:Arial, Helvetica, sans-serif ;
+             background-color: blanchedalmond;
+             margin: 0;
+             padding: 20px;
+        }
+        h1{
+            text-align: center;
+            color:blue;
+
+        }
+        section{
+            background-color: black;
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0, 0, 0.1);
+            max-width:500px ;
+            
+        }
+        input{
+            width: 40%;
+            padding: 8px;
+            margin: 5px;
+            border-radius: 6px ;
+            border: 2px solid red;
+        }
+        button{
+            background-color: lightcoral;
+            color: antiquewhite;
+            border: none;
+            padding: 10px 30px;
+            border-radius: 8px;
+            cursor : pointer;
+            margin-top: 10px;
+        
+        }
+        button:hover{
+            background-color: lightgreen;
+
+
+        }
+        #result{
+            font-weight: bold;
+            color: brown;
+        }
+    
+        
+        
+
+    </style>
+</head>
+<body>
+    <section>
+        <h1>Scholarship Eligibility</h1>
+        <input type="number"id="Mark"placeholder="Enter Average Mark (%)"min="0" max="100"><br>
+        <input type="number"id="Income"placeholder="Enter Family Income($)"min="0"><br>
+
+        <button onclick="CheckScholarship()">Check Eligibility</button>
+
+    </section>
+    <h1 id="result"></h1>
+    <script>
+        function CheckScholarship(){
+            let Mark=Number(document.getElementById('Mark').value);
+            let Income= Number(document.getElementById('Income').value);
+
+
+            
+                
+           if (Mark >= 85 && Income <= 300000) {
+                document.getElementById('result').innerHTML = "Eligible for Scholarship";
+            } else {
+                document.getElementById('result').innerHTML = "Not Eligible for Scholarship";
+            }
+        }
+
+
+    </script>
+    
+</body>
+</html>

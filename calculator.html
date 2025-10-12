@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+</head>
+<body class="calculation">
+    <div>
+        <h1>Calculator</h1>
+    </div>
+    <div>
+        <p>Enter your number: <input id="text" type="number" placeholder="e.g. 1"></p>
+    </div>
+    <div id="answer"></div>
+    <div>
+        <p>
+            <button onclick="setOperation('add')" class="operator">+</button>
+            <button onclick="setOperation('sub')" class="operator">-</button>
+            <button onclick="setOperation('mult')" class="operator">×</button>
+            <button onclick="setOperation('divi')" class="operator">÷</button>
+            <button onclick="calculate()" class="operator">=</button>
+            <button onclick="clearCalc()" class="operator">Clear</button>
+        </p>
+    </div>
+
+</body>
+</html>
